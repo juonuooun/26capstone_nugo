@@ -1,0 +1,7 @@
+# Raspberry Pi OS(64bit) 기준. picamera2, gpiozero, opencv는 apt 패키지로 설치하는 것을 권장
+# (sudo apt install -y python3-picamera2 python3-gpiozero python3-opencv, venv는 --system-site-packages로 생성)
+requests
+python-dotenv
+numpy
+google-genai
+firebase-admin

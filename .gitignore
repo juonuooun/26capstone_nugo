@@ -1,0 +1,19 @@
+# 비밀 키·설정 (절대 올리지 않음)
+*.env
+.env
+serviceAccount.json
+*service-account*.json
+
+# 실행 중 생기는 파일
+__pycache__/
+venv/
+tts_cache/
+visitor_photos/
+check_photos/
+*.wav
+*.mp3
+*.jsonl
+
+# 개발 환경
+.vscode/
+.DS_Store
